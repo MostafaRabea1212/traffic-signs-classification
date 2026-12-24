@@ -1,0 +1,9 @@
+# Dataset file (456 MB — auto-downloaded from Kaggle via kagglehub when running the notebook)
+data0.pickle
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
